@@ -1,0 +1,340 @@
+{
+  "perfiles": [
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000001",
+      "nombre": "Alejandro Vargas",
+      "genero": "M",
+      "edad": 28,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000002", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000003", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000005", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000002",
+      "nombre": "Beatriz Moreno",
+      "genero": "F",
+      "edad": 26,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000001", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000004", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000007", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000010", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000003",
+      "nombre": "Camilo Ortega",
+      "genero": "M",
+      "edad": 31,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000001", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000006", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000009", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000012", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000004",
+      "nombre": "Daniela Castro",
+      "genero": "F",
+      "edad": 24,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000002", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000008", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000011", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000015", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000005",
+      "nombre": "Eduardo Silva",
+      "genero": "M",
+      "edad": 29,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000001", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000006", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000013", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000017", "calidad": 2}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000006",
+      "nombre": "Fernanda Reyes",
+      "genero": "F",
+      "edad": 33,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000003", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000005", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000014", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000018", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000007",
+      "nombre": "Gabriel Mendoza",
+      "genero": "M",
+      "edad": 27,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000002", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000009", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000016", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000008",
+      "nombre": "Helena Paredes",
+      "genero": "F",
+      "edad": 25,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000004", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000011", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000019", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000020", "calidad": 2}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000009",
+      "nombre": "Ignacio Vega",
+      "genero": "M",
+      "edad": 30,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000003", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000007", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000012", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000021", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000010",
+      "nombre": "Julia Sandoval",
+      "genero": "F",
+      "edad": 28,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000002", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000013", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000022", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000011",
+      "nombre": "Kevin Rojas",
+      "genero": "M",
+      "edad": 26,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000004", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000008", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000023", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000012",
+      "nombre": "Luciana Herrera",
+      "genero": "F",
+      "edad": 32,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000003", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000009", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000014", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000024", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000013",
+      "nombre": "Martín Campos",
+      "genero": "M",
+      "edad": 29,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000005", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000010", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000025", "calidad": 2}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000014",
+      "nombre": "Natalia Blanco",
+      "genero": "F",
+      "edad": 34,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000006", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000012", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000018", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000026", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000015",
+      "nombre": "Oscar Navarro",
+      "genero": "M",
+      "edad": 23,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000004", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000019", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000027", "calidad": 5}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000016",
+      "nombre": "Patricia Soto",
+      "genero": "F",
+      "edad": 27,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000007", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000020", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000028", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000017",
+      "nombre": "Ricardo Fuentes",
+      "genero": "M",
+      "edad": 35,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000005", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000021", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000029", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000018",
+      "nombre": "Sabrina Cortés",
+      "genero": "F",
+      "edad": 31,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000006", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000014", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000024", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000030", "calidad": 2}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000019",
+      "nombre": "Tomás Guerrero",
+      "genero": "M",
+      "edad": 24,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000008", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000015", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000027", "calidad": 5}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000020",
+      "nombre": "Valentina Cruz",
+      "genero": "F",
+      "edad": 26,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000008", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000016", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000023", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000028", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000021",
+      "nombre": "William Acosta",
+      "genero": "M",
+      "edad": 33,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000009", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000017", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000029", "calidad": 5}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000022",
+      "nombre": "Ximena Delgado",
+      "genero": "F",
+      "edad": 28,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000010", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000025", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000030", "calidad": 5}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000023",
+      "nombre": "Yolanda Parra",
+      "genero": "F",
+      "edad": 25,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000011", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000020", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000027", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000024",
+      "nombre": "Zacarías Molina",
+      "genero": "M",
+      "edad": 30,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000012", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000018", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000026", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000025",
+      "nombre": "Andrea Salazar",
+      "genero": "F",
+      "edad": 29,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000013", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000022", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000026",
+      "nombre": "Bruno Rivas",
+      "genero": "M",
+      "edad": 36,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000014", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000024", "calidad": 3}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000027",
+      "nombre": "Carolina Ibarra",
+      "genero": "F",
+      "edad": 22,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000015", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000019", "calidad": 5},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000023", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000028",
+      "nombre": "Damián Escobar",
+      "genero": "M",
+      "edad": 27,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000016", "calidad": 4},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000020", "calidad": 4}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000029",
+      "nombre": "Emilia Carrillo",
+      "genero": "F",
+      "edad": 34,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000017", "calidad": 3},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000021", "calidad": 5}
+      ]
+    },
+    {
+      "id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000030",
+      "nombre": "Felipe Aguilar",
+      "genero": "M",
+      "edad": 28,
+      "amistades": [
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000018", "calidad": 2},
+        {"id": "a1b2c3d4-e5f6-4a1b-8c9d-000000000022", "calidad": 5}
+      ]
+    }
+  ]
+}
